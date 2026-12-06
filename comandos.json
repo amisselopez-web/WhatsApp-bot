@@ -1,0 +1,15 @@
+[
+  {"nome":"menu","descricao":"Mostra o menu","categoria":"Base"},
+  {"nome":"me","descricao":"Mostra teus dados","categoria":"Base"},
+  {"nome":"sair","descricao":"Bot sai do grupo - So dono","categoria":"Sair/Entrar"},
+  {"nome":"entra","descricao":"Bot entra no grupo pelo link - So dono","categoria":"Sair/Entrar"},
+  {"nome":"grupodecomandos","descricao":"Ativa grupo de comandos - So dono","categoria":"Grupo de Comandos"},
+  {"nome":"dono","descricao":"Ver ou trocar dono - So dono","categoria":"Dono"},
+  {"nome":"alugar","descricao":"Alugar grupo - So dono","categoria":"Aluguel"},
+  {"nome":"aluguelinfo","descricao":"Resumo dos grupos - So dono","categoria":"Aluguel"},
+  {"nome":"ban","descricao":"Banir membro - So ADM","categoria":"Admin C3"},
+  {"nome":"add","descricao":"Adicionar membro - So ADM","categoria":"Admin C3"},
+  {"nome":"grupos","descricao":"Lista grupos - So dono","categoria":"Manipular Outro Bot"},
+  {"nome":"enviar","descricao":"Manda comando no outro bot - So dono","categoria":"Manipular Outro Bot"},
+  {"nome":"silencio","descricao":"Liga/desliga silencio","categoria":"Silencio"}
+]

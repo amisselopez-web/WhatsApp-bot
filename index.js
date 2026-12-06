@@ -31,3 +31,4 @@ client.on('message', async (msg) => {
   }
   if (texto === 'ajuda') {
     msg.reply('Estou aqui para ajudar! Digite 
+    

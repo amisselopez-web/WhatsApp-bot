@@ -30,8 +30,4 @@ client.on('message', async (msg) => {
     msg.reply('Menu:\n1 - Digite OI para falar comigo\n2 - Digite MENU para ver isso\n3 - Digite AJUDA');
   }
   if (texto === 'ajuda') {
-    msg.reply('Estou aqui para ajudar! Digite MENU para ver as opções.');
-  }
-});
-
-client.initialize();
+    msg.reply('Estou aqui para ajudar! Digite 
